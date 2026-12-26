@@ -30,7 +30,6 @@
     tipsList: document.getElementById('tipsList'),
     closeTipsBtn: document.getElementById('closeTipsBtn'),
     okTipsBtn: document.getElementById('okTipsBtn'),
-    shareBtn: document.getElementById('shareBtn'),
     zoomModal: document.getElementById('zoomModal'),
     zoomImg: document.getElementById('zoomImg'),
     zoomCaption: document.getElementById('zoomCaption'),
@@ -440,10 +439,6 @@
   els.tipsMask.addEventListener('click', closeTips);
   els.closeTipsBtn.addEventListener('click', closeTips);
   els.okTipsBtn.addEventListener('click', closeTips);
-
-  els.shareBtn.addEventListener('click', () => {
-    copyText(window.location.href, '已复制当前页面链接');
-  });
 
   els.zoomModal.addEventListener('click', (e) => {
     if (e.target === els.zoomModal || e.target === els.closeZoomBtn) closeZoom();
