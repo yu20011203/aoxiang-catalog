@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#1f76b8" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <title>翱翔的报价表</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand-row">
+        <button id="tipsBtn" class="pill-btn" type="button" aria-label="下单须知">下单须知</button>
+        <h1 id="shopTitle">翱翔的报价表</h1>
+        <button id="shareBtn" class="pill-btn" type="button" aria-label="分享">复制链接</button>
+      </div>
+      <div class="search-row">
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="M20 20l-3.5-3.5"></path>
+          </svg>
+          <input id="searchInput" type="search" placeholder="搜索商品名称或分类..." autocomplete="off" />
+          <button id="clearSearch" type="button" hidden aria-label="清空搜索">×</button>
+        </div>
+      </div>
+      <div id="noticeBar" class="notice-bar"></div>
+    </header>
+
+    <div class="main-layout">
+      <aside id="categoryNav" class="cat-sidebar" aria-label="商品分类"></aside>
+      <main class="product-pane">
+        <div class="pane-head">
+          <h2 id="currentCatTitle">全部商品</h2>
+          <span id="resultCount" class="count-badge"></span>
+        </div>
+        <div id="productList" class="product-list"></div>
+      </main>
+    </div>
+
+    <footer class="bottom-bar">
+      <div id="summaryBtn" class="summary" role="button" tabindex="0" aria-label="打开购物车">
+        <div class="total-line">
+          <strong id="totalPrice">¥0</strong>
+          <span id="savedHint" class="saved-hint" hidden></span>
+        </div>
+        <div id="summarySub" class="summary-sub">已选 0 件 · 满5包包邮</div>
+      </div>
+      <button id="openCartBtn" class="cart-btn" type="button">
+        <span>清单/购物车</span>
+        <i id="cartBadge" hidden>0</i>
+      </button>
+    </footer>
+  </div>
+
+  <!-- 购物车抽屉 -->
+  <div id="cartMask" class="mask" hidden></div>
+  <section id="cartDrawer" class="drawer" role="dialog" aria-modal="true" aria-label="已选清单" hidden>
+    <div class="sheet-head">
+      <strong>已选清单</strong>
+      <div class="head-actions">
+        <button id="clearCartBtn" class="text-btn danger" type="button">清空</button>
+        <button id="closeCartBtn" class="icon-close" type="button" aria-label="关闭">×</button>
+      </div>
+    </div>
+    <div id="cartBody" class="sheet-body"></div>
+    <div class="sheet-foot">
+      <div id="cartBreakdown" class="breakdown"></div>
+      <div class="sheet-btns">
+        <button id="copyOrderBtn" class="primary-btn" type="button">一键复制订单清单</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 下单须知弹窗 -->
+  <div id="tipsMask" class="mask" hidden></div>
+  <section id="tipsModal" class="modal" role="dialog" aria-modal="true" aria-label="下单须知" hidden>
+    <div class="sheet-head">
+      <strong>下单须知</strong>
+      <button id="closeTipsBtn" class="icon-close" type="button" aria-label="关闭">×</button>
+    </div>
+    <ul id="tipsList" class="tips-list"></ul>
+    <button id="okTipsBtn" class="primary-btn" type="button">我知道了</button>
+  </section>
+
+  <!-- 图片放大预览 -->
+  <div id="zoomModal" class="zoom-modal" role="dialog" aria-modal="true" aria-label="商品预览" hidden>
+    <button id="closeZoomBtn" class="zoom-close" type="button" aria-label="关闭预览">×</button>
+    <img id="zoomImg" src="" alt="" />
+    <div id="zoomCaption" class="zoom-caption"></div>
+  </div>
+
+  <div id="toast" class="toast" role="status" hidden></div>
+
+  <script src="./data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
