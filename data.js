@@ -32,7 +32,7 @@ window.CATALOG = {
       "name": "查普曼香草粗（上头）",
       "price": 4000,
       "description": "",
-      "image": "./images/p_000.jpg"
+      "image": "./images/p_000.jpg?v=hd"
     },
     {
       "id": 2,
@@ -41,7 +41,7 @@ window.CATALOG = {
       "name": "查普曼香草葡萄粗",
       "price": 4000,
       "description": "",
-      "image": "./images/p_001.jpg"
+      "image": "./images/p_001.jpg?v=hd"
     },
     {
       "id": 3,
@@ -50,7 +50,7 @@ window.CATALOG = {
       "name": "简版黑卡比龙中短",
       "price": 5000,
       "description": "",
-      "image": "./images/p_002.jpg"
+      "image": "./images/p_002.jpg?v=hd"
     },
     {
       "id": 4,
@@ -59,7 +59,7 @@ window.CATALOG = {
       "name": "简版黑卡比龙中长",
       "price": 5000,
       "description": "",
-      "image": "./images/p_003.jpg"
+      "image": "./images/p_003.jpg?v=hd"
     },
     {
       "id": 5,
@@ -68,7 +68,7 @@ window.CATALOG = {
       "name": "查普曼粗树莓",
       "price": 4000,
       "description": "",
-      "image": "./images/p_004.jpg"
+      "image": "./images/p_004.jpg?v=hd"
     },
     {
       "id": 6,
@@ -77,7 +77,7 @@ window.CATALOG = {
       "name": "细查普曼树莓（甜美）",
       "price": 3800,
       "description": "",
-      "image": "./images/p_005.jpg"
+      "image": "./images/p_005.jpg?v=hd"
     },
     {
       "id": 7,
@@ -86,7 +86,7 @@ window.CATALOG = {
       "name": "粗查普曼巧克力（中焦香甜+顶级）",
       "price": 4000,
       "description": "",
-      "image": "./images/p_006.jpg"
+      "image": "./images/p_006.jpg?v=hd"
     },
     {
       "id": 8,
@@ -95,7 +95,7 @@ window.CATALOG = {
       "name": "细查普曼巧克力",
       "price": 4000,
       "description": "",
-      "image": "./images/p_007.jpg"
+      "image": "./images/p_007.jpg?v=hd"
     },
     {
       "id": 9,
@@ -104,7 +104,7 @@ window.CATALOG = {
       "name": "粗查普曼青苹果（中焦甜果+顶级）",
       "price": 4000,
       "description": "",
-      "image": "./images/p_008.jpg"
+      "image": "./images/p_008.jpg?v=hd"
     },
     {
       "id": 10,
@@ -113,7 +113,7 @@ window.CATALOG = {
       "name": "韩版黑总裁",
       "price": 9800,
       "description": "",
-      "image": "./images/p_009.jpg"
+      "image": "./images/p_009.jpg?v=hd"
     },
     {
       "id": 11,
@@ -122,7 +122,7 @@ window.CATALOG = {
       "name": "韩版绿总裁",
       "price": 9800,
       "description": "",
-      "image": "./images/p_010.jpg"
+      "image": "./images/p_010.jpg?v=hd"
     },
     {
       "id": 12,
@@ -131,7 +131,7 @@ window.CATALOG = {
       "name": "中版白总裁",
       "price": 9800,
       "description": "",
-      "image": "./images/p_011.jpg"
+      "image": "./images/p_011.jpg?v=hd"
     },
     {
       "id": 13,
@@ -140,7 +140,7 @@ window.CATALOG = {
       "name": "中版黑总裁",
       "price": 9800,
       "description": "",
-      "image": "./images/p_012.jpg"
+      "image": "./images/p_012.jpg?v=hd"
     },
     {
       "id": 14,
@@ -149,7 +149,7 @@ window.CATALOG = {
       "name": "日版卡比龙黑总裁",
       "price": 9800,
       "description": "",
-      "image": "./images/p_013.jpg"
+      "image": "./images/p_013.jpg?v=hd"
     },
     {
       "id": 15,
@@ -158,7 +158,7 @@ window.CATALOG = {
       "name": "民主党樱桃",
       "price": 3700,
       "description": "",
-      "image": "./images/p_014.jpg"
+      "image": "./images/p_014.jpg?v=hd"
     },
     {
       "id": 16,
@@ -167,7 +167,7 @@ window.CATALOG = {
       "name": "民主党咖啡",
       "price": 3700,
       "description": "",
-      "image": "./images/p_015.jpg"
+      "image": "./images/p_015.jpg?v=hd"
     },
     {
       "id": 17,
@@ -176,7 +176,7 @@ window.CATALOG = {
       "name": "曼切斯特草莓薄荷",
       "price": 3200,
       "description": "",
-      "image": "./images/p_016.jpg"
+      "image": "./images/p_016.jpg?v=hd"
     },
     {
       "id": 18,
@@ -185,7 +185,7 @@ window.CATALOG = {
       "name": "万宝路西瓜双爆",
       "price": 4000,
       "description": "",
-      "image": "./images/p_017.jpg"
+      "image": "./images/p_017.jpg?v=hd"
     },
     {
       "id": 19,
@@ -194,7 +194,7 @@ window.CATALOG = {
       "name": "本土细樱花限定",
       "price": 5500,
       "description": "",
-      "image": "./images/p_018.jpg"
+      "image": "./images/p_018.jpg?v=hd"
     },
     {
       "id": 20,
@@ -203,7 +203,7 @@ window.CATALOG = {
       "name": "俄版万宝路纯巧",
       "price": 4800,
       "description": "",
-      "image": "./images/p_019.jpg"
+      "image": "./images/p_019.jpg?v=hd"
     },
     {
       "id": 21,
@@ -212,7 +212,7 @@ window.CATALOG = {
       "name": "万宝路薄荷巧克力（大众常选）",
       "price": 4500,
       "description": "",
-      "image": "./images/p_020.jpg"
+      "image": "./images/p_020.jpg?v=hd"
     },
     {
       "id": 22,
@@ -221,7 +221,7 @@ window.CATALOG = {
       "name": "万宝路粗樱花（这还用说吗必须夯啊）",
       "price": 3800,
       "description": "",
-      "image": "./images/p_021.jpg"
+      "image": "./images/p_021.jpg?v=hd"
     },
     {
       "id": 23,
@@ -230,7 +230,7 @@ window.CATALOG = {
       "name": "夏日盛典水蜜桃（甜+香）",
       "price": 3800,
       "description": "",
-      "image": "./images/p_022.jpg"
+      "image": "./images/p_022.jpg?v=hd"
     },
     {
       "id": 24,
@@ -239,7 +239,7 @@ window.CATALOG = {
       "name": "万宝路热带水果（清甜+中凉）",
       "price": 3800,
       "description": "",
-      "image": "./images/p_023.jpg"
+      "image": "./images/p_023.jpg?v=hd"
     },
     {
       "id": 25,
@@ -248,7 +248,7 @@ window.CATALOG = {
       "name": "万宝路欧盟柑橘（夯）",
       "price": 4000,
       "description": "",
-      "image": "./images/p_024.jpg"
+      "image": "./images/p_024.jpg?v=hd"
     },
     {
       "id": 26,
@@ -257,7 +257,7 @@ window.CATALOG = {
       "name": "新款单爆哈密瓜（夯 偏甜）",
       "price": 3800,
       "description": "",
-      "image": "./images/p_025.jpg"
+      "image": "./images/p_025.jpg?v=hd"
     },
     {
       "id": 27,
@@ -266,7 +266,7 @@ window.CATALOG = {
       "name": "细双爆哈密瓜（薄荷蜜瓜 偏凉）",
       "price": 3800,
       "description": "",
-      "image": "./images/p_026.jpg"
+      "image": "./images/p_026.jpg?v=hd"
     },
     {
       "id": 28,
@@ -275,7 +275,7 @@ window.CATALOG = {
       "name": "完税万宝路23巧克力",
       "price": 5500,
       "description": "",
-      "image": "./images/p_027.jpg"
+      "image": "./images/p_027.jpg?v=hd"
     },
     {
       "id": 29,
@@ -284,7 +284,7 @@ window.CATALOG = {
       "name": "完税万宝路巧克力11号",
       "price": 5500,
       "description": "",
-      "image": "./images/p_028.jpg"
+      "image": "./images/p_028.jpg?v=hd"
     },
     {
       "id": 30,
@@ -293,7 +293,7 @@ window.CATALOG = {
       "name": "本土细草莓（夯）",
       "price": 5200,
       "description": "",
-      "image": "./images/p_029.jpg"
+      "image": "./images/p_029.jpg?v=hd"
     },
     {
       "id": 31,
@@ -302,7 +302,7 @@ window.CATALOG = {
       "name": "万宝路细草莓（免税版 与便利店版有差距）",
       "price": 3700,
       "description": "",
-      "image": "./images/p_030.jpg"
+      "image": "./images/p_030.jpg?v=hd"
     },
     {
       "id": 32,
@@ -311,7 +311,7 @@ window.CATALOG = {
       "name": "万宝路哈密瓜双爆（夯）",
       "price": 4000,
       "description": "",
-      "image": "./images/p_031.jpg"
+      "image": "./images/p_031.jpg?v=hd"
     },
     {
       "id": 33,
@@ -320,7 +320,7 @@ window.CATALOG = {
       "name": "万宝路细樱花（免税版 与便利店版有差距）",
       "price": 3700,
       "description": "",
-      "image": "./images/p_032.jpg"
+      "image": "./images/p_032.jpg?v=hd"
     },
     {
       "id": 34,
@@ -329,7 +329,7 @@ window.CATALOG = {
       "name": "俄版蓝莓双爆",
       "price": 4500,
       "description": "",
-      "image": "./images/p_033.jpg"
+      "image": "./images/p_033.jpg?v=hd"
     },
     {
       "id": 35,
@@ -338,7 +338,7 @@ window.CATALOG = {
       "name": "俄版夏日盛典",
       "price": 4500,
       "description": "",
-      "image": "./images/p_034.jpg"
+      "image": "./images/p_034.jpg?v=hd"
     },
     {
       "id": 36,
@@ -347,7 +347,7 @@ window.CATALOG = {
       "name": "俄版樱桃巧",
       "price": 4800,
       "description": "",
-      "image": "./images/p_035.jpg"
+      "image": "./images/p_035.jpg?v=hd"
     },
     {
       "id": 37,
@@ -356,7 +356,7 @@ window.CATALOG = {
       "name": "万宝路黑冰双（爆凉）",
       "price": 3800,
       "description": "",
-      "image": "./images/p_036.jpg"
+      "image": "./images/p_036.jpg?v=hd"
     },
     {
       "id": 38,
@@ -365,7 +365,7 @@ window.CATALOG = {
       "name": "万宝路蓝莓双爆",
       "price": 3800,
       "description": "",
-      "image": "./images/p_037.jpg"
+      "image": "./images/p_037.jpg?v=hd"
     },
     {
       "id": 39,
@@ -374,7 +374,7 @@ window.CATALOG = {
       "name": "万宝路黑冰单（凉爆）",
       "price": 3800,
       "description": "",
-      "image": "./images/p_038.jpg"
+      "image": "./images/p_038.jpg?v=hd"
     },
     {
       "id": 40,
@@ -383,7 +383,7 @@ window.CATALOG = {
       "name": "蓝莓酸奶（夯）",
       "price": 3700,
       "description": "",
-      "image": "./images/p_039.jpg"
+      "image": "./images/p_039.jpg?v=hd"
     },
     {
       "id": 41,
@@ -392,7 +392,7 @@ window.CATALOG = {
       "name": "水蜜桃酸奶（甜 中夯）",
       "price": 3700,
       "description": "",
-      "image": "./images/p_040.jpg"
+      "image": "./images/p_040.jpg?v=hd"
     },
     {
       "id": 42,
@@ -401,7 +401,7 @@ window.CATALOG = {
       "name": "香蕉拿铁（新品）",
       "price": 3700,
       "description": "",
-      "image": "./images/p_041.jpg"
+      "image": "./images/p_041.jpg?v=hd"
     },
     {
       "id": 43,
@@ -410,7 +410,7 @@ window.CATALOG = {
       "name": "爱喜喜马拉雅冰川",
       "price": 3400,
       "description": "",
-      "image": "./images/p_042.jpg"
+      "image": "./images/p_042.jpg?v=hd"
     },
     {
       "id": 44,
@@ -419,7 +419,7 @@ window.CATALOG = {
       "name": "喜马拉雅冬季（凉感）",
       "price": 3300,
       "description": "",
-      "image": "./images/p_043.jpg"
+      "image": "./images/p_043.jpg?v=hd"
     },
     {
       "id": 45,
@@ -428,7 +428,7 @@ window.CATALOG = {
       "name": "喜马拉雅青提（中甜中凉）",
       "price": 3700,
       "description": "",
-      "image": "./images/p_044.jpg"
+      "image": "./images/p_044.jpg?v=hd"
     },
     {
       "id": 46,
@@ -437,7 +437,7 @@ window.CATALOG = {
       "name": "本土登喜路哈密瓜（夯）",
       "price": 5500,
       "description": "",
-      "image": "./images/p_045.jpg"
+      "image": "./images/p_045.jpg?v=hd"
     },
     {
       "id": 47,
@@ -446,7 +446,7 @@ window.CATALOG = {
       "name": "巴黎水蜜桃（夯）",
       "price": 5500,
       "description": "",
-      "image": "./images/p_046.jpg"
+      "image": "./images/p_046.jpg?v=hd"
     },
     {
       "id": 48,
@@ -455,7 +455,7 @@ window.CATALOG = {
       "name": "登喜路伦敦蜜瓜（夯）",
       "price": 5500,
       "description": "",
-      "image": "./images/p_047.jpg"
+      "image": "./images/p_047.jpg?v=hd"
     },
     {
       "id": 49,
@@ -464,7 +464,7 @@ window.CATALOG = {
       "name": "爱喜可乐（中甜中凉）",
       "price": 3300,
       "description": "",
-      "image": "./images/p_048.jpg"
+      "image": "./images/p_048.jpg?v=hd"
     },
     {
       "id": 50,
@@ -473,7 +473,7 @@ window.CATALOG = {
       "name": "爱喜泡泡糖（微凉+泡泡糖）",
       "price": 3700,
       "description": "",
-      "image": "./images/p_049.jpg"
+      "image": "./images/p_049.jpg?v=hd"
     },
     {
       "id": 51,
@@ -482,7 +482,7 @@ window.CATALOG = {
       "name": "爱喜地球冰结（微甜+凉）",
       "price": 3400,
       "description": "",
-      "image": "./images/p_050.jpg"
+      "image": "./images/p_050.jpg?v=hd"
     },
     {
       "id": 52,
@@ -491,7 +491,7 @@ window.CATALOG = {
       "name": "朱古力橙子（甜）",
       "price": 3300,
       "description": "",
-      "image": "./images/p_051.jpg"
+      "image": "./images/p_051.jpg?v=hd"
     },
     {
       "id": 53,
@@ -500,7 +500,7 @@ window.CATALOG = {
       "name": "爱喜黑松（适合喜欢稍微带劲）",
       "price": 4200,
       "description": "",
-      "image": "./images/p_052.jpg"
+      "image": "./images/p_052.jpg?v=hd"
     },
     {
       "id": 54,
@@ -509,7 +509,7 @@ window.CATALOG = {
       "name": "爱喜白松（稍微带劲）",
       "price": 4200,
       "description": "",
-      "image": "./images/p_053.jpg"
+      "image": "./images/p_053.jpg?v=hd"
     },
     {
       "id": 55,
@@ -518,7 +518,7 @@ window.CATALOG = {
       "name": "爱喜水果冰淇淋",
       "price": 3400,
       "description": "",
-      "image": "./images/p_054.jpg"
+      "image": "./images/p_054.jpg?v=hd"
     },
     {
       "id": 56,
@@ -527,7 +527,7 @@ window.CATALOG = {
       "name": "爱喜薄荷4mg（透心凉）",
       "price": 3400,
       "description": "",
-      "image": "./images/p_055.jpg"
+      "image": "./images/p_055.jpg?v=hd"
     },
     {
       "id": 57,
@@ -536,7 +536,7 @@ window.CATALOG = {
       "name": "爱喜葡萄双爆",
       "price": 3700,
       "description": "",
-      "image": "./images/p_056.jpg"
+      "image": "./images/p_056.jpg?v=hd"
     },
     {
       "id": 58,
@@ -545,7 +545,7 @@ window.CATALOG = {
       "name": "爱喜苹果双爆",
       "price": 3700,
       "description": "",
-      "image": "./images/p_057.jpg"
+      "image": "./images/p_057.jpg?v=hd"
     },
     {
       "id": 59,
@@ -554,7 +554,7 @@ window.CATALOG = {
       "name": "爱喜芒果双爆（甜）",
       "price": 3700,
       "description": "",
-      "image": "./images/p_058.jpg"
+      "image": "./images/p_058.jpg?v=hd"
     },
     {
       "id": 60,
@@ -563,7 +563,7 @@ window.CATALOG = {
       "name": "爱喜橙子双爆（凉）",
       "price": 3700,
       "description": "",
-      "image": "./images/p_059.jpg"
+      "image": "./images/p_059.jpg?v=hd"
     },
     {
       "id": 61,
@@ -572,7 +572,7 @@ window.CATALOG = {
       "name": "爱喜葡萄1mg（很淡 慎重选）",
       "price": 3300,
       "description": "",
-      "image": "./images/p_060.jpg"
+      "image": "./images/p_060.jpg?v=hd"
     },
     {
       "id": 62,
@@ -581,7 +581,7 @@ window.CATALOG = {
       "name": "加勒比（粗雪茄口+橘子甜口）",
       "price": 3300,
       "description": "",
-      "image": "./images/p_061.jpg"
+      "image": "./images/p_061.jpg?v=hd"
     },
     {
       "id": 63,
@@ -590,7 +590,7 @@ window.CATALOG = {
       "name": "橘子冰淇淋（夯，甜+凉）",
       "price": 3300,
       "description": "",
-      "image": "./images/p_062.jpg"
+      "image": "./images/p_062.jpg?v=hd"
     },
     {
       "id": 64,
@@ -599,7 +599,7 @@ window.CATALOG = {
       "name": "宝恒香草冰淇淋双爆",
       "price": 3700,
       "description": "",
-      "image": "./images/p_063.jpg"
+      "image": "./images/p_063.jpg?v=hd"
     },
     {
       "id": 65,
@@ -608,7 +608,7 @@ window.CATALOG = {
       "name": "宝恒可乐（甜+中凉）",
       "price": 3300,
       "description": "",
-      "image": "./images/p_064.jpg"
+      "image": "./images/p_064.jpg?v=hd"
     },
     {
       "id": 66,
@@ -617,7 +617,7 @@ window.CATALOG = {
       "name": "签名细雪茄（橘子纯雪茄）高端",
       "price": 6800,
       "description": "",
-      "image": "./images/p_065.jpg"
+      "image": "./images/p_065.jpg?v=hd"
     },
     {
       "id": 67,
@@ -626,7 +626,7 @@ window.CATALOG = {
       "name": "签名粗雪茄（橘子口纯雪）高端",
       "price": 6800,
       "description": "",
-      "image": "./images/p_066.jpg"
+      "image": "./images/p_066.jpg?v=hd"
     },
     {
       "id": 68,
@@ -635,7 +635,7 @@ window.CATALOG = {
       "name": "宝恒小雪茄5mg（适合喜欢一点力气的）",
       "price": 3500,
       "description": "",
-      "image": "./images/p_067.jpg"
+      "image": "./images/p_067.jpg?v=hd"
     },
     {
       "id": 69,
@@ -644,7 +644,7 @@ window.CATALOG = {
       "name": "雪茄大师6号（粗 浓厚雪茄香味）",
       "price": 3500,
       "description": "",
-      "image": "./images/p_068.jpg"
+      "image": "./images/p_068.jpg?v=hd"
     },
     {
       "id": 70,
@@ -653,7 +653,7 @@ window.CATALOG = {
       "name": "小雪茄1mg（淡淡雪茄口）",
       "price": 3300,
       "description": "",
-      "image": "./images/p_069.jpg"
+      "image": "./images/p_069.jpg?v=hd"
     },
     {
       "id": 71,
@@ -662,7 +662,7 @@ window.CATALOG = {
       "name": "莫吉托（凉+酒和绿叶混合）",
       "price": 3300,
       "description": "",
-      "image": "./images/p_070.jpg"
+      "image": "./images/p_070.jpg?v=hd"
     },
     {
       "id": 72,
@@ -671,7 +671,7 @@ window.CATALOG = {
       "name": "七星赤玉",
       "price": 4200,
       "description": "",
-      "image": "./images/p_071.jpg"
+      "image": "./images/p_071.jpg?v=hd"
     },
     {
       "id": 73,
@@ -680,7 +680,7 @@ window.CATALOG = {
       "name": "七星哈密瓜",
       "price": 4000,
       "description": "",
-      "image": "./images/p_072.jpg"
+      "image": "./images/p_072.jpg?v=hd"
     },
     {
       "id": 74,
@@ -689,7 +689,7 @@ window.CATALOG = {
       "name": "柔和七星蓝莓1mg细",
       "price": 4000,
       "description": "",
-      "image": "./images/p_073.jpg"
+      "image": "./images/p_073.jpg?v=hd"
     },
     {
       "id": 75,
@@ -698,7 +698,7 @@ window.CATALOG = {
       "name": "柔和七星柠檬1mg细（夯）",
       "price": 4000,
       "description": "",
-      "image": "./images/p_074.jpg"
+      "image": "./images/p_074.jpg?v=hd"
     },
     {
       "id": 76,
@@ -707,7 +707,7 @@ window.CATALOG = {
       "name": "柔和七星柠檬1mg粗（夯）",
       "price": 4000,
       "description": "",
-      "image": "./images/p_075.jpg"
+      "image": "./images/p_075.jpg?v=hd"
     },
     {
       "id": 77,
@@ -716,7 +716,7 @@ window.CATALOG = {
       "name": "夏日西瓜（巨凉+西瓜微甜）",
       "price": 3800,
       "description": "",
-      "image": "./images/p_076.jpg"
+      "image": "./images/p_076.jpg?v=hd"
     },
     {
       "id": 78,
@@ -725,7 +725,7 @@ window.CATALOG = {
       "name": "七星蓝莓5mg",
       "price": 3800,
       "description": "",
-      "image": "./images/p_077.jpg"
+      "image": "./images/p_077.jpg?v=hd"
     },
     {
       "id": 79,
@@ -734,7 +734,7 @@ window.CATALOG = {
       "name": "七星青苹果双爆",
       "price": 3800,
       "description": "",
-      "image": "./images/p_078.jpg"
+      "image": "./images/p_078.jpg?v=hd"
     },
     {
       "id": 80,
@@ -743,7 +743,7 @@ window.CATALOG = {
       "name": "七星草莓奶茶",
       "price": 5200,
       "description": "",
-      "image": "./images/p_079.jpg"
+      "image": "./images/p_079.jpg?v=hd"
     },
     {
       "id": 81,
@@ -752,7 +752,7 @@ window.CATALOG = {
       "name": "落日海滩（西瓜哈密瓜口+香甜微凉）",
       "price": 3800,
       "description": "",
-      "image": "./images/p_080.jpg"
+      "image": "./images/p_080.jpg?v=hd"
     },
     {
       "id": 82,
@@ -761,7 +761,7 @@ window.CATALOG = {
       "name": "七星12mg",
       "price": 4000,
       "description": "",
-      "image": "./images/p_081.jpg"
+      "image": "./images/p_081.jpg?v=hd"
     },
     {
       "id": 83,
@@ -770,7 +770,7 @@ window.CATALOG = {
       "name": "七星10mg",
       "price": 4000,
       "description": "",
-      "image": "./images/p_082.jpg"
+      "image": "./images/p_082.jpg?v=hd"
     },
     {
       "id": 84,
@@ -779,7 +779,7 @@ window.CATALOG = {
       "name": "软黑4mg",
       "price": 5500,
       "description": "",
-      "image": "./images/p_083.jpg"
+      "image": "./images/p_083.jpg?v=hd"
     },
     {
       "id": 85,
@@ -788,7 +788,7 @@ window.CATALOG = {
       "name": "软白14mg",
       "price": 888800,
       "description": "原页面价格为占位/询价，下单前请咨询客服。",
-      "image": "./images/p_084.jpg"
+      "image": "./images/p_084.jpg?v=hd"
     },
     {
       "id": 86,
@@ -797,7 +797,7 @@ window.CATALOG = {
       "name": "夜埃菲尔猫",
       "price": 5500,
       "description": "",
-      "image": "./images/p_085.jpg"
+      "image": "./images/p_085.jpg?v=hd"
     },
     {
       "id": 87,
@@ -806,7 +806,7 @@ window.CATALOG = {
       "name": "企鹅冰淇淋",
       "price": 3300,
       "description": "",
-      "image": "./images/p_086.jpg"
+      "image": "./images/p_086.jpg?v=hd"
     },
     {
       "id": 88,
@@ -815,7 +815,7 @@ window.CATALOG = {
       "name": "青苹果（顶级）",
       "price": 3700,
       "description": "",
-      "image": "./images/p_087.jpg"
+      "image": "./images/p_087.jpg?v=hd"
     },
     {
       "id": 89,
@@ -824,7 +824,7 @@ window.CATALOG = {
       "name": "葡萄（葡萄味正+微凉）",
       "price": 3700,
       "description": "",
-      "image": "./images/p_088.jpg"
+      "image": "./images/p_088.jpg?v=hd"
     },
     {
       "id": 90,
@@ -833,7 +833,7 @@ window.CATALOG = {
       "name": "铁塔西瓜",
       "price": 3700,
       "description": "",
-      "image": "./images/p_089.jpg"
+      "image": "./images/p_089.jpg?v=hd"
     },
     {
       "id": 91,
@@ -842,7 +842,7 @@ window.CATALOG = {
       "name": "水蜜桃（顶级）",
       "price": 3700,
       "description": "",
-      "image": "./images/p_090.jpg"
+      "image": "./images/p_090.jpg?v=hd"
     },
     {
       "id": 92,
@@ -851,7 +851,7 @@ window.CATALOG = {
       "name": "蜂蜜柚子（中甜+口味新颖）",
       "price": 3300,
       "description": "",
-      "image": "./images/p_091.jpg"
+      "image": "./images/p_091.jpg?v=hd"
     },
     {
       "id": 93,
@@ -860,7 +860,7 @@ window.CATALOG = {
       "name": "酸奶（顶级）",
       "price": 3300,
       "description": "",
-      "image": "./images/p_092.jpg"
+      "image": "./images/p_092.jpg?v=hd"
     },
     {
       "id": 94,
@@ -869,7 +869,7 @@ window.CATALOG = {
       "name": "红酒（人上人）",
       "price": 3300,
       "description": "",
-      "image": "./images/p_093.jpg"
+      "image": "./images/p_093.jpg?v=hd"
     },
     {
       "id": 95,
@@ -878,7 +878,7 @@ window.CATALOG = {
       "name": "五味象之谜（五味盲盒爆）",
       "price": 3300,
       "description": "",
-      "image": "./images/p_094.jpg"
+      "image": "./images/p_094.jpg?v=hd"
     },
     {
       "id": 96,
@@ -887,7 +887,7 @@ window.CATALOG = {
       "name": "人猿香蕉",
       "price": 3300,
       "description": "",
-      "image": "./images/p_095.jpg"
+      "image": "./images/p_095.jpg?v=hd"
     },
     {
       "id": 97,
@@ -896,7 +896,7 @@ window.CATALOG = {
       "name": "铁塔咖啡猫",
       "price": 3700,
       "description": "",
-      "image": "./images/p_096.jpg"
+      "image": "./images/p_096.jpg?v=hd"
     },
     {
       "id": 98,
@@ -914,7 +914,7 @@ window.CATALOG = {
       "name": "旗舰杆",
       "price": 70000,
       "description": "",
-      "image": "./images/p_098.jpg"
+      "image": "./images/p_098.jpg?v=hd"
     },
     {
       "id": 100,
@@ -923,7 +923,7 @@ window.CATALOG = {
       "name": "樱桃",
       "price": 3700,
       "description": "",
-      "image": "./images/p_099.jpg"
+      "image": "./images/p_099.jpg?v=hd"
     },
     {
       "id": 101,
@@ -932,7 +932,7 @@ window.CATALOG = {
       "name": "热带雨林烟",
       "price": 3700,
       "description": "",
-      "image": "./images/p_100.jpg"
+      "image": "./images/p_100.jpg?v=hd"
     },
     {
       "id": 102,
@@ -941,7 +941,7 @@ window.CATALOG = {
       "name": "整条系列",
       "price": 28800,
       "description": "所有产品均有整条（规格：客户是上帝）；整条询价，280仅部分价格。",
-      "image": "./images/p_101.jpg"
+      "image": "./images/p_101.jpg?v=hd"
     }
   ]
 };
