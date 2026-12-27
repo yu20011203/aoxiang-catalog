@@ -956,9 +956,9 @@ window.CATALOG = {
       "id": 104,
       "cat": 4,
       "category": "七星",
-      "name": "CASTER 5",
+      "name": "卡斯特奶香5号",
       "price": 4200,
-      "description": "SYMPHONIC 系列",
+      "description": "CASTER 5 · SYMPHONIC 系列",
       "image": "./images/caster-5.jpg?v=1"
     },
     {
@@ -974,10 +974,18 @@ window.CATALOG = {
       "id": 106,
       "cat": 4,
       "category": "七星",
-      "name": "ESSE ONE",
+      "name": "柔和侧推粗1mg",
       "price": 4000,
-      "description": "LS · Less Smoke Smell",
+      "description": "ESSE ONE · LS · Less Smoke Smell",
       "image": "./images/esse-one.jpg?v=1"
+    }    ,{
+      "id": 107,
+      "cat": 1,
+      "category": "万宝路",
+      "name": "韩版白绿薄荷",
+      "price": 4000,
+      "description": "绿色包装",
+      "image": "./images/marlboro-white-green.jpg?v=1"
     }
   ]
 };
