@@ -986,6 +986,14 @@ window.CATALOG = {
       "price": 4000,
       "description": "绿色包装",
       "image": "./images/marlboro-white-green.jpg?v=1"
+    }    ,{
+      "id": 108,
+      "cat": 4,
+      "category": "七星",
+      "name": "柔和侧推粗3mg",
+      "price": 4000,
+      "description": "",
+      "image": "./images/soft-push-thick-3mg.jpg?v=1"
     }
   ]
 };
