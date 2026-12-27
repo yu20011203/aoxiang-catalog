@@ -942,6 +942,42 @@ window.CATALOG = {
       "price": 28800,
       "description": "所有产品均有整条（规格：客户是上帝）；整条询价，280仅部分价格。",
       "image": "./images/p_101.jpg?v=hd"
+    },
+    {
+      "id": 103,
+      "cat": 1,
+      "category": "万宝路",
+      "name": "韩版红万",
+      "price": 4000,
+      "description": "The One Red · 红色包装",
+      "image": "./images/one-red.jpg?v=1"
+    },
+    {
+      "id": 104,
+      "cat": 4,
+      "category": "七星",
+      "name": "CASTER 5",
+      "price": 4200,
+      "description": "SYMPHONIC 系列",
+      "image": "./images/caster-5.jpg?v=1"
+    },
+    {
+      "id": 105,
+      "cat": 4,
+      "category": "七星",
+      "name": "韩版软黑4mg",
+      "price": 4500,
+      "description": "Seven Stars Charcoal Filter 4",
+      "image": "./images/seven-stars-charcoal-4.jpg?v=1"
+    },
+    {
+      "id": 106,
+      "cat": 4,
+      "category": "七星",
+      "name": "ESSE ONE",
+      "price": 4000,
+      "description": "LS · Less Smoke Smell",
+      "image": "./images/esse-one.jpg?v=1"
     }
   ]
 };
